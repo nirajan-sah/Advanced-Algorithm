@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.virtual*/
+
+# Jupyter Notebook checkpoints & virtual documents
+.ipynb_checkpoints/
+.virtual_documents/
+
+# All Jupyter Notebooks (optional - uncomment if you don't want to track any .ipynb files)
+# *.ipynb
